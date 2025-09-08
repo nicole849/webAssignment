@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: arial,tahoma;
+}
+html{
+    scroll-behavior: smooth;
+}
+.container {
+    margin: 0;
+    padding:0;
+    list-style: none;
+    box-sizing: border-box;
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+    
+}
+  nav {
+    background:black;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: small;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    height: 80px;
+    z-index: 1000;
+
+}
+
+nav ul {
+   
+    text-align: center;
+    justify-content: center;
+     display: flex;
+    
+}
+
+
+nav ul li {
+    display: flex;
+    font-size: 6px;
+    text-transform: uppercase;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    color: white;
+
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.image-container{
+    padding:0;
+    width: 50%;
+    position: relative;
+    display:flex;
+    text-align: center;
+    justify-content: center;
+    height: 50%; 
+     opacity: 70%;
+    
+
+
+}
+.hero{
+    width: 100%;
+    height: 700px;
+   
+}
+.text-overlay{  
+    top: 40%;
+    position: absolute;
+    text-align: center;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 15em;
+
+}
+.text-overlay p{
+    max-width: 500px;
+    justify-content: center;
+
+}
+
+.text-overlay h1{
+    max-width: 800px;
+    font-weight: bold;
+    font-size: 60px;
+    
+    
+
+}
+/*why choose-us*/
+.title{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: goldenrod;
+    padding-bottom: 70px;
+    
+}
+
+.choose{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+}
+.whyUs{
+    background-color: black;
+    border: none;
+}
+.title{
+    padding-bottom: 30px;
+    padding-top: 40px;
+}
+P{
+    color: white;
+}
+h2{
+    color: goldenrod;
+    padding-bottom: 10px;
+}
+.design{
+display: flex;
+}
+.adesign{
+    padding-bottom: 50px;
+    padding-right: 10px;
+
+}
+.hummer img{
+    width: 50px;
+    padding-left: 40px; 
+}
+.quality{
+    display: flex;
+}
+.aquality{
+    padding-right: 10px;
+    
+}
+.price{
+    display: flex;
+}
+.aprices{
+    padding-left: 30px;
+    padding-bottom: 50px;
+}
+.support{
+    display: flex;
+}
+ .asupport{
+    padding-left: 30px;
+ }
+
+
+/* our collection */
+.collection{
+    background: #f3f3f3;
+    text-align: center;
+    color: black;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.collect{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+   
+}
+.chair{
+    background:white;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    position: relative;
+
+}
+
+.collect :hover{
+    background-color: goldenrod;
+}
+.triangle-badge{
+    width: 0;
+    height: 0;
+    border-top: 60px solid red;
+    border-right: 60px solid white;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.triangle-text{
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    color: white;
+    font-size: 18px;
+    transform: rotate(-45deg);
+    text-align: center;
+}
+.chair img{
+    width: 100%;
+    height: auto;
+}
+.chair h2{
+    font-size: 18px;
+    margin: 10px 0 5px;
+
+}
+.chair p1{
+    font-size: 14px;
+    color: #555;
+}
+h3{
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.dollars{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+    /* color: black; */
+
+.upper{
+    display: flex;
+}
+.lower{
+    display: flex;
+}
+
+
+/*our designer page*/
+.text H1{
+    color: goldenrod;
+    max-width: 800px;
+    font-weight: bold;
+    font-size: 60px;
+    padding-top: 80px;
+    padding-bottom: 100px;
+    text-align: center;
+    justify-content: top;
+    padding-left: 230px;
+}
+.image-container{
+    background-image: url(../Image/pic8.png);
+}
+.image-container{
+    width: 100%;
+    height:40%;
+    padding-bottom:300px;
+}
+.images{
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+    width: 80%;
+    
+}
+
+
+
+
+.righty{
+    text-align: bottom;
+}
+.text-overlay{
+    text-align: top;
+}
+
+
+/*our project*/
+.pictures{
+    height:auto;
+    max-width:100%;
+    display: flex;
+   
+    
+}
+
+.pic6{
+    width: 25%;
+}
+
+
+.pic3{
+    width: 25%;
+}
+.pic4{
+    width: 25%;
+}
+.pic5{
+    width: 25%;
+}
+
+
+/*our blog*/
+
+.parts{
+    display: flex;
+    text-align: center;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+.pic{
+    background-color: white;
+}
+ .blogger{
+     padding-top: 30px;
+    padding-bottom: 30px;
+   text-align: center;
+    background: #f3f3f3; 
+}
+.parts button{
+    margin-left: 10px;
+}
+
+.pic{
+    color: black;
+}
+
+h6{
+    padding-bottom: 50px;
+}
+button{
+    background: goldenrod;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    width: 100px;
+    height: 5px;
+    justify-content: center;
+    border: none;
+}
+
+
+/*contact*/
+.contena{
+    background: black;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 150px;
+    display: flex;
+    
+    gap: 50px;
+    
+    
+}
+.appa{
+    min-width: fit-content;
+}
+ .righty{
+    display: flex;
+   }
+   .righty hr{
+    color: gold;
+    background-color: gold;
+    width: 2px;
+   }
+ 
+ .text{
+    padding-left: 10px;
+ }
+h4{
+    color: goldenrod;   
+}
+
+input{
+    padding: 15px;
+    background-color: black;
+    color: #fff;
+}
+
+    
+
+    
+    
+
+
+
+    
+
+    
+
+
